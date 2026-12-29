@@ -1,0 +1,12 @@
+<html><head><title>Scan Report</title>
+    <style>body{font-family:Arial;margin:30px}
+    table{border-collapse:collapse;width:100%}
+    td,th{border:1px solid #ccc;padding:8px;text-align:left}
+    th{background:#222;color:white}</style></head><body>
+    <h1>Network Security Assessment Report</h1>
+    <p>Generated: 2026-11-26 15:17</p>
+    <h2>Overall Risk Score: 96/100 (Critical)</h2>
+    <table><tr><th>Host</th><th>Port</th><th>Service</th>
+    <th>Banner</th><th>Risk</th><th>Notes</th><th>Fix Advice</th></tr><tr><td>127.0.0.1</td><td>21</td><td>FTP</td><td>220 (vsftpd 2.3.4)</td><td style='color:#c62828;font-weight:bold'>Critical</td><td>Outdated version: vsftpd 2.3.4 | CVE-2011-2523</td><td>Disable FTP and use SFTP instead.</td></tr><tr><td>127.0.0.1</td><td>23</td><td>Telnet</td><td>Telnet service ready</td><td style='color:#c62828;font-weight:bold'>Critical</td><td></td><td>Disable Telnet immediately and use SSH.</td></tr><tr><td>127.0.0.1</td><td>25</td><td>SMTP</td><td>220 mail ESMTP Postfix</td><td style='color:#f9a825;font-weight:bold'>Medium</td><td></td><td>Require authentication, restrict relaying, enable TLS.</td></tr><tr><td>127.0.0.1</td><td>3306</td><td>MySQL</td><td>5.0.51a-MySQL</td><td style='color:#f9a825;font-weight:bold'>Medium</td><td></td><td>Do not expose the database publicly. Bind it to localhost or use a firewall.</td></tr></table>
+    <h2>Extra details: 127.0.0.1</h2>
+    </body></html>

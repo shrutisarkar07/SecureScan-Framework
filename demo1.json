@@ -1,0 +1,45 @@
+[
+  {
+    "ip": "127.0.0.1",
+    "ports": [
+      {
+        "port": 21,
+        "service": "FTP",
+        "banner": "220 (vsftpd 2.3.4)",
+        "risk": "Critical",
+        "note": "Outdated version: vsftpd 2.3.4 | CVE-2011-2523"
+      },
+      {
+        "port": 23,
+        "service": "Telnet",
+        "banner": "Telnet service ready",
+        "risk": "Critical",
+        "note": ""
+      },
+      {
+        "port": 25,
+        "service": "SMTP",
+        "banner": "220 mail ESMTP Postfix",
+        "risk": "Medium",
+        "note": ""
+      },
+      {
+        "port": 445,
+        "service": "SMB",
+        "banner": "",
+        "risk": "High",
+        "note": ""
+      },
+      {
+        "port": 3306,
+        "service": "MySQL",
+        "banner": "5.0.51a-MySQL",
+        "risk": "Medium",
+        "note": ""
+      }
+    ],
+    "dns": null,
+    "ssl": null,
+    "headers": {}
+  }
+]
